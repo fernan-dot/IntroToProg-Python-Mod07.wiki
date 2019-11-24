@@ -14,5 +14,5 @@ Program Being Executed
  ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2017_15_40-Cortana.jpg)
 Program Code
 3.3.2	“Loading”: This extracts or “unpickles” the data by reading it or “loading” it from file named “AppData.dat”:
- 
+ ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2017_29_23-Cortana.jpg)
 Program Code
