@@ -2,7 +2,7 @@
 ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2016_35_39-Start.jpg)
 Program Code
 3.2	Exception Handling: Out next step here is to basically check for input errors in case the user types any erroneous or invalid information. Notice how we are being explicit about asking for the age in a numeric format. We are “trying” by asking the user for his/her age and evaluate the input as an Integer. We are using “except” command to treat anything different and handle it as invalid. 
- 
+![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2016_39_20-Start.jpg) 
 Program Code
 Here’s is an example of what would happen when the user enters the “age” as strings:
  
