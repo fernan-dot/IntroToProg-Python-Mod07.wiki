@@ -5,7 +5,7 @@ Program Code
 ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2016_39_20-Start.jpg) 
 Program Code
 Here’s is an example of what would happen when the user enters the “age” as strings:
- 
+ ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2016_56_19-Cortana.jpg)
 Program Being Executed
 3.3	Evaluating correct inputs: If the users enters the “age” as Integers then the program spits out the information entered as follows:
  
