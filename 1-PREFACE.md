@@ -1,0 +1,1 @@
+1.1	The purpose of this assignment is to understand how exception handling and Python’s pickle method works. We will start by giving a general explanation of “pickling” according to our research and then proceed to examine a programming code and how it applies the methods
