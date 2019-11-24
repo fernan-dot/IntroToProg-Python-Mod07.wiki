@@ -11,7 +11,7 @@ Program Being Executed
  ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2016_57_05-Cortana.jpg)
 Program Being Executed
 3.3.1	“Dumping”: This saves pickled version of the data by storing it or “dumping” it to the named “AppData.dat” binary file. Notice how we employ the “wb” term for writing and replacing all contents; not to append. 
- 
+ ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2017_15_40-Cortana.jpg)
 Program Code
 3.3.2	“Loading”: This extracts or “unpickles” the data by reading it or “loading” it from file named “AppData.dat”:
  
