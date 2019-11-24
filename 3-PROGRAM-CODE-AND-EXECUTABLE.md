@@ -8,7 +8,7 @@ Here’s is an example of what would happen when the user enters the “age” a
  ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2016_56_19-Cortana.jpg)
 Program Being Executed
 3.3	Evaluating correct inputs: If the users enters the “age” as Integers then the program spits out the information entered as follows:
- 
+ ![](https://github.com/fernan-dot/IntroToProg-Python-Mod07/blob/master/2019-11-23%2016_57_05-Cortana.jpg)
 Program Being Executed
 3.3.1	“Dumping”: This saves pickled version of the data by storing it or “dumping” it to the named “AppData.dat” binary file. Notice how we employ the “wb” term for writing and replacing all contents; not to append. 
  
